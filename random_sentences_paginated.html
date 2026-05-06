@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='utf-8'>
+<title>400 Lorem Sentences</title>
+
+<style id="codex-pagination-style">
+:root {
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --page-margin-top: 25mm;
+  --page-margin-right: 12mm;
+  --page-margin-bottom: 25mm;
+  --page-margin-left: 12mm;
+  --page-content-height: calc(var(--page-height) - var(--page-margin-top) - var(--page-margin-bottom));
+}
+
+body.codex-pagination-enabled {
+  background: #f0f2f5;
+  padding: 30px 16px;
+}
+
+#codex-pagination-source {
+  display: none;
+}
+
+#codex-pagination-container {
+  width: min(var(--page-width), 100%);
+  max-width: none;
+  margin: 0 auto;
+}
+
+.codex-page {
+  box-sizing: border-box;
+  width: var(--page-width);
+  height: var(--page-height);
+  margin: 0 auto 22px;
+  padding: var(--page-margin-top) var(--page-margin-right) var(--page-margin-bottom) var(--page-margin-left);
+  background: #fff;
+  border: 1px solid #dbe3ef;
+  border-radius: 14px;
+  box-shadow: 0 10px 32px rgba(15, 23, 42, 0.14);
+  position: relative;
+  overflow: hidden;
+}
+
+.codex-page-inner {
+  height: var(--page-content-height);
+  overflow: hidden;
+}
+
+.codex-page-number {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--page-margin-bottom) / 2 - 2mm);
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: #64748b;
+}
+
+.codex-flow-block {
+  margin: 0 0 12px;
+}
+
+.codex-flow-block.codex-flow-start {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.codex-flow-block.codex-flow-start:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.codex-speaker-tag {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.codex-speaker-tag.question {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.codex-speaker-tag.answer {
+  background: #111827;
+  color: #fff;
+}
+
+.codex-flow-block > :last-child {
+  margin-bottom: 0;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body.codex-pagination-enabled {
+    background: #fff;
+    padding: 0;
+  }
+
+  #codex-pagination-container {
+    width: var(--page-width);
+    margin: 0;
+  }
+
+  .codex-page {
+    box-sizing: border-box;
+    width: var(--page-width);
+    height: var(--page-height);
+    margin: 0;
+    padding: var(--page-margin-top) var(--page-margin-right) var(--page-margin-bottom) var(--page-margin-left);
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+  }
+
+  .codex-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .codex-page-inner {
+    height: var(--page-content-height);
+    overflow: hidden;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  body.codex-pagination-enabled {
+    padding: 12px;
+  }
+
+  #codex-pagination-container {
+    width: 100%;
+  }
+
+  .codex-page {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 20px 16px 40px;
+    margin-bottom: 16px;
+    overflow: visible;
+  }
+
+  .codex-page-inner {
+    height: auto;
+    overflow: visible;
+  }
+}
+</style>
+
+</head>
+<body><div id="codex-pagination-source">
+  <p>Porro non quaerat labore labore etincidunt adipisci sit.</p>
+  <p>Eius neque sit quiquia eius.</p>
+  <p>Labore porro quaerat velit.</p>
+  <p>Etincidunt labore modi aliquam eius numquam.</p>
+  <p>Non est voluptatem dolorem adipisci voluptatem.</p>
+  <p>Velit amet dolorem magnam velit ipsum dolor quaerat.</p>
+  <p>Numquam dolorem tempora est.</p>
+  <p>Quisquam eius ipsum eius sed sit.</p>
+  <p>Eius numquam consectetur aliquam adipisci.</p>
+  <p>Quisquam dolor est porro ipsum modi.</p>
+  <p>Dolore dolor dolor magnam.</p>
+  <p>Adipisci adipisci voluptatem dolore.</p>
+  <p>Velit sit voluptatem consectetur dolorem numquam labore ut.</p>
+  <p>Sit etincidunt ipsum dolor.</p>
+  <p>Sit modi labore neque ipsum neque sed.</p>
+  <p>Etincidunt consectetur amet etincidunt sed.</p>
+  <p>Est etincidunt labore voluptatem amet porro.</p>
+  <p>Consectetur dolor ipsum ipsum ipsum.</p>
+  <p>Consectetur amet labore amet sed adipisci dolorem.</p>
+  <p>Dolor etincidunt amet voluptatem voluptatem porro dolorem sed.</p>
+  <p>Magnam aliquam modi eius.</p>
+  <p>Ipsum porro non tempora.</p>
+  <p>Modi quaerat quiquia neque sed.</p>
+  <p>Eius etincidunt dolorem est dolor quiquia.</p>
+  <p>Quisquam voluptatem non adipisci.</p>
+  <p>Non dolore quiquia labore aliquam labore quaerat consectetur.</p>
+  <p>Non magnam numquam est modi.</p>
+  <p>Quaerat tempora ut adipisci.</p>
+  <p>Ut labore sed tempora consectetur aliquam.</p>
+  <p>Dolor etincidunt dolorem sit dolor voluptatem etincidunt.</p>
+  <p>Magnam ipsum est sit etincidunt.</p>
+  <p>Ut neque magnam voluptatem ipsum est.</p>
+  <p>Dolorem voluptatem ipsum voluptatem neque ipsum dolore.</p>
+  <p>Dolorem eius neque quisquam amet labore est.</p>
+  <p>Sit adipisci dolore modi ipsum dolorem tempora dolor.</p>
+  <p>Ipsum quaerat magnam quiquia.</p>
+  <p>Neque labore est modi dolore.</p>
+  <p>Dolor amet est ut labore sit.</p>
+  <p>Numquam dolor dolore consectetur non eius ipsum.</p>
+  <p>Ut eius consectetur sit eius quisquam sit.</p>
+  <p>Modi voluptatem dolore velit est quisquam consectetur magnam.</p>
+  <p>Non neque dolore etincidunt sed.</p>
+  <p>Velit voluptatem est voluptatem est.</p>
+  <p>Non adipisci magnam quaerat dolore labore.</p>
+  <p>Ut velit est quiquia amet est magnam ut.</p>
+  <p>Est dolor neque adipisci.</p>
+  <p>Neque etincidunt voluptatem voluptatem aliquam est neque magnam.</p>
+  <p>Dolorem numquam quisquam quaerat.</p>
+  <p>Adipisci voluptatem adipisci non modi dolore.</p>
+  <p>Consectetur eius eius quiquia.</p>
+  <p>Eius aliquam consectetur porro adipisci quiquia aliquam.</p>
+  <p>Consectetur non non non est voluptatem consectetur.</p>
+  <p>Numquam velit magnam quisquam etincidunt dolor.</p>
+  <p>Modi quisquam ut neque eius tempora.</p>
+  <p>Sit dolore amet magnam est ut quiquia modi.</p>
+  <p>Aliquam quiquia neque dolore ut est amet eius.</p>
+  <p>Magnam sed dolor quaerat dolorem amet.</p>
+  <p>Eius velit labore magnam aliquam dolor magnam velit.</p>
+  <p>Est numquam quisquam dolorem.</p>
+  <p>Etincidunt labore adipisci voluptatem dolore porro neque.</p>
+  <p>Quaerat voluptatem sit dolorem non dolore dolore.</p>
+  <p>Adipisci neque modi etincidunt.</p>
+  <p>Velit ipsum adipisci sed numquam voluptatem velit.</p>
+  <p>Non aliquam adipisci dolore etincidunt.</p>
+  <p>Est velit consectetur aliquam.</p>
+  <p>Tempora neque tempora quisquam sit.</p>
+  <p>Sed amet voluptatem sed est.</p>
+  <p>Dolorem numquam ipsum ipsum.</p>
+  <p>Numquam dolorem eius porro neque labore est amet.</p>
+  <p>Quaerat quisquam ipsum numquam dolore.</p>
+  <p>Est non sed ut ipsum numquam dolorem neque.</p>
+  <p>Quiquia labore dolore tempora voluptatem consectetur.</p>
+  <p>Dolorem dolore modi tempora aliquam ut.</p>
+  <p>Adipisci aliquam tempora velit.</p>
+  <p>Quisquam quiquia porro dolore dolor.</p>
+  <p>Est voluptatem adipisci non eius.</p>
+  <p>Etincidunt neque amet quaerat velit voluptatem dolor.</p>
+  <p>Neque neque numquam eius numquam quisquam tempora.</p>
+  <p>Ipsum quisquam quisquam dolore.</p>
+  <p>Sed dolorem eius consectetur adipisci sed.</p>
+  <p>Velit sed etincidunt amet labore.</p>
+  <p>Tempora labore labore quiquia est neque quisquam amet.</p>
+  <p>Etincidunt tempora sit dolor.</p>
+  <p>Eius porro consectetur dolorem.</p>
+  <p>Labore sed quiquia velit neque voluptatem.</p>
+  <p>Consectetur non ipsum quisquam.</p>
+  <p>Sed aliquam quisquam non eius aliquam tempora aliquam.</p>
+  <p>Magnam dolorem aliquam ut eius labore labore quiquia.</p>
+  <p>Sed sit quaerat ipsum modi quiquia.</p>
+  <p>Aliquam dolor quaerat adipisci velit non dolore.</p>
+  <p>Aliquam dolor dolorem est porro.</p>
+  <p>Non dolorem voluptatem dolor ipsum dolor velit quaerat.</p>
+  <p>Numquam ipsum amet dolore.</p>
+  <p>Labore eius ipsum dolor etincidunt quaerat amet quisquam.</p>
+  <p>Dolor etincidunt ipsum ipsum non.</p>
+  <p>Quiquia porro sed quiquia tempora aliquam non.</p>
+  <p>Sed amet aliquam sit adipisci quisquam.</p>
+  <p>Etincidunt dolore modi quaerat adipisci velit magnam porro.</p>
+  <p>Dolorem quisquam adipisci ut velit eius magnam etincidunt.</p>
+  <p>Labore ut numquam numquam velit magnam quisquam non.</p>
+  <p>Sit quisquam etincidunt quiquia ut ipsum aliquam.</p>
+  <p>Numquam sit est dolore numquam labore.</p>
+  <p>Magnam consectetur tempora quaerat adipisci tempora voluptatem quisquam.</p>
+  <p>Neque dolore aliquam sed tempora quaerat tempora tempora.</p>
+  <p>Eius neque ipsum modi amet.</p>
+  <p>Sit velit modi quisquam.</p>
+  <p>Amet sed adipisci sit dolore numquam porro.</p>
+  <p>Consectetur modi etincidunt amet porro.</p>
+  <p>Neque numquam ipsum voluptatem consectetur velit.</p>
+  <p>Ut neque quaerat amet etincidunt labore.</p>
+  <p>Sed velit porro etincidunt sed aliquam dolor.</p>
+  <p>Neque sit modi velit velit.</p>
+  <p>Voluptatem quiquia dolorem etincidunt modi est.</p>
+  <p>Quiquia dolore neque modi quiquia.</p>
+  <p>Consectetur ut velit labore.</p>
+  <p>Ipsum velit numquam numquam dolor quaerat.</p>
+  <p>Quiquia dolor quaerat porro quaerat quaerat porro aliquam.</p>
+  <p>Dolor adipisci eius sed.</p>
+  <p>Sit numquam non porro.</p>
+  <p>Voluptatem quisquam quisquam dolore.</p>
+  <p>Quisquam magnam ipsum etincidunt aliquam consectetur.</p>
+  <p>Dolor numquam neque labore labore.</p>
+  <p>Labore non dolorem sit modi.</p>
+  <p>Numquam magnam dolorem modi.</p>
+  <p>Quaerat etincidunt consectetur dolorem sit est.</p>
+  <p>Sit amet neque labore aliquam numquam.</p>
+  <p>Velit sed quiquia non sed.</p>
+  <p>Modi velit voluptatem ipsum dolorem dolor ipsum.</p>
+  <p>Sed dolor sit etincidunt labore tempora ut quiquia.</p>
+  <p>Voluptatem quiquia quisquam est magnam quaerat tempora etincidunt.</p>
+  <p>Dolore quiquia dolore voluptatem est numquam.</p>
+  <p>Ipsum dolor tempora modi quisquam etincidunt dolor dolorem.</p>
+  <p>Dolore quaerat tempora velit etincidunt sit voluptatem quiquia.</p>
+  <p>Modi consectetur sed adipisci.</p>
+  <p>Tempora numquam voluptatem etincidunt est voluptatem.</p>
+  <p>Magnam ut adipisci ipsum adipisci.</p>
+  <p>Aliquam consectetur quaerat quiquia dolor adipisci dolor.</p>
+  <p>Porro eius ipsum sit.</p>
+  <p>Non sit labore magnam.</p>
+  <p>Magnam dolorem quaerat neque.</p>
+  <p>Non numquam etincidunt modi modi.</p>
+  <p>Amet neque aliquam tempora voluptatem labore labore adipisci.</p>
+  <p>Numquam est quiquia porro labore tempora.</p>
+  <p>Labore tempora dolorem eius.</p>
+  <p>Consectetur sit tempora quisquam quiquia dolore quaerat modi.</p>
+  <p>Voluptatem porro adipisci non sed amet modi.</p>
+  <p>Ut magnam neque dolore ut voluptatem.</p>
+  <p>Quisquam numquam dolore sit neque dolore quaerat.</p>
+  <p>Sit numquam est quisquam dolore.</p>
+  <p>Dolor adipisci tempora non non.</p>
+  <p>Numquam dolorem ut dolore.</p>
+  <p>Dolor voluptatem quisquam neque quisquam porro etincidunt labore.</p>
+  <p>Neque non consectetur dolorem eius neque non dolor.</p>
+  <p>Porro eius quiquia velit amet non neque.</p>
+  <p>Aliquam dolor sit voluptatem tempora aliquam magnam.</p>
+  <p>Eius sed modi est tempora.</p>
+  <p>Porro amet dolor ipsum numquam.</p>
+  <p>Quaerat numquam numquam non.</p>
+  <p>Magnam est voluptatem dolorem eius magnam neque sed.</p>
+  <p>Velit sit dolor amet amet quisquam eius aliquam.</p>
+  <p>Velit dolorem est labore consectetur eius neque.</p>
+  <p>Etincidunt quiquia consectetur voluptatem.</p>
+  <p>Dolore quisquam consectetur eius sed.</p>
+  <p>Sit quisquam porro quaerat etincidunt adipisci ipsum velit.</p>
+  <p>Dolor non ipsum etincidunt.</p>
+  <p>Numquam neque neque porro quisquam.</p>
+  <p>Quisquam est ipsum quaerat magnam velit est.</p>
+  <p>Dolore adipisci consectetur quiquia non modi magnam.</p>
+  <p>Numquam dolorem consectetur tempora consectetur velit.</p>
+  <p>Neque consectetur tempora quaerat ut dolore ut adipisci.</p>
+  <p>Adipisci tempora eius non non neque.</p>
+  <p>Eius labore adipisci quisquam porro ut.</p>
+  <p>Dolore etincidunt amet est quaerat.</p>
+  <p>Velit est quaerat numquam dolorem voluptatem quaerat eius.</p>
+  <p>Non modi dolore adipisci voluptatem quisquam modi etincidunt.</p>
+  <p>Consectetur numquam quiquia etincidunt sit consectetur.</p>
+  <p>Modi voluptatem quaerat eius.</p>
+  <p>Aliquam numquam tempora numquam est.</p>
+  <p>Dolore non quaerat magnam numquam.</p>
+  <p>Consectetur quiquia quaerat neque.</p>
+  <p>Velit adipisci etincidunt numquam eius.</p>
+  <p>Dolore etincidunt tempora velit aliquam est ipsum.</p>
+  <p>Sed velit sit aliquam.</p>
+  <p>Sit non magnam est quaerat dolorem.</p>
+  <p>Ut dolorem modi ut quaerat dolore.</p>
+  <p>Quaerat neque aliquam etincidunt neque quiquia adipisci.</p>
+  <p>Aliquam velit est porro.</p>
+  <p>Neque quiquia non est.</p>
+  <p>Velit neque velit quisquam dolore labore ipsum aliquam.</p>
+  <p>Neque dolore etincidunt labore.</p>
+  <p>Sit dolore est quiquia consectetur dolorem amet.</p>
+  <p>Voluptatem porro voluptatem non consectetur tempora sed.</p>
+  <p>Porro dolor quiquia quiquia neque.</p>
+  <p>Ut quisquam ipsum dolorem.</p>
+  <p>Velit quiquia porro quiquia sed tempora.</p>
+  <p>Adipisci dolor neque consectetur neque.</p>
+  <p>Magnam adipisci dolorem aliquam numquam est magnam.</p>
+  <p>Voluptatem tempora modi quaerat numquam neque tempora velit.</p>
+  <p>Quaerat neque amet ut.</p>
+  <p>Dolorem sit quaerat amet voluptatem modi magnam.</p>
+  <p>Modi consectetur quaerat velit.</p>
+  <p>Etincidunt tempora labore labore magnam.</p>
+  <p>Modi labore quiquia quaerat consectetur amet.</p>
+  <p>Dolorem est etincidunt voluptatem adipisci tempora quaerat.</p>
+  <p>Quaerat sed numquam magnam dolor sit neque numquam.</p>
+  <p>Amet dolor modi amet sit ut sit quaerat.</p>
+  <p>Adipisci ut porro ipsum.</p>
+  <p>Est velit sed consectetur modi quisquam non voluptatem.</p>
+  <p>Dolore aliquam est tempora sed.</p>
+  <p>Tempora modi dolore quaerat quisquam amet ut.</p>
+  <p>Sed etincidunt quaerat etincidunt labore non etincidunt etincidunt.</p>
+  <p>Tempora quiquia dolorem etincidunt.</p>
+  <p>Labore sit dolor sit neque dolorem.</p>
+  <p>Numquam adipisci etincidunt consectetur.</p>
+  <p>Non non magnam non.</p>
+  <p>Modi sed eius quiquia magnam.</p>
+  <p>Voluptatem voluptatem dolor sit consectetur.</p>
+  <p>Neque neque amet neque ipsum est.</p>
+  <p>Quiquia dolor consectetur ut velit numquam velit.</p>
+  <p>Magnam aliquam amet aliquam magnam.</p>
+  <p>Est tempora sit quiquia.</p>
+  <p>Magnam non dolor eius est consectetur amet.</p>
+  <p>Aliquam magnam etincidunt voluptatem est.</p>
+  <p>Adipisci ut sed aliquam porro.</p>
+  <p>Modi etincidunt non adipisci magnam ut sit.</p>
+  <p>Adipisci numquam etincidunt quaerat etincidunt magnam.</p>
+  <p>Numquam quaerat adipisci sit porro porro quaerat quaerat.</p>
+  <p>Quiquia quaerat magnam est dolor.</p>
+  <p>Dolore adipisci labore est sit tempora quisquam.</p>
+  <p>Non quisquam dolorem dolore neque amet.</p>
+  <p>Non neque amet ipsum.</p>
+  <p>Neque quiquia voluptatem dolor consectetur quiquia eius neque.</p>
+  <p>Dolorem aliquam consectetur est.</p>
+  <p>Dolorem velit aliquam quaerat quiquia.</p>
+  <p>Numquam modi labore quiquia labore voluptatem.</p>
+  <p>Eius ut non est est porro porro.</p>
+  <p>Sit amet non labore ipsum.</p>
+  <p>Magnam ipsum labore ipsum amet.</p>
+  <p>Sed dolorem consectetur eius.</p>
+  <p>Labore magnam eius porro labore porro.</p>
+  <p>Dolor aliquam modi etincidunt.</p>
+  <p>Ut labore quiquia modi tempora non.</p>
+  <p>Aliquam quaerat adipisci eius.</p>
+  <p>Aliquam neque eius modi quaerat numquam non aliquam.</p>
+  <p>Ipsum quisquam non ut aliquam.</p>
+  <p>Non voluptatem dolor velit adipisci eius.</p>
+  <p>Consectetur velit quiquia ut neque dolore adipisci modi.</p>
+  <p>Ipsum ipsum neque modi.</p>
+  <p>Non modi modi velit neque.</p>
+  <p>Modi sit quiquia aliquam quiquia dolorem.</p>
+  <p>Non dolorem velit est.</p>
+  <p>Consectetur voluptatem ut magnam dolore ipsum.</p>
+  <p>Eius ipsum dolorem voluptatem eius sed.</p>
+  <p>Amet quisquam quiquia dolorem non.</p>
+  <p>Dolore sit dolor dolor quaerat voluptatem velit neque.</p>
+  <p>Quisquam dolore velit quaerat.</p>
+  <p>Dolorem dolorem numquam dolore.</p>
+  <p>Quiquia est ipsum ut.</p>
+  <p>Tempora amet quiquia ut.</p>
+  <p>Magnam velit sit sit.</p>
+  <p>Eius magnam eius ipsum consectetur.</p>
+  <p>Sed numquam modi quiquia porro consectetur non.</p>
+  <p>Eius neque porro dolorem magnam tempora.</p>
+  <p>Velit quaerat aliquam quisquam dolor non dolorem amet.</p>
+  <p>Eius neque numquam neque quisquam modi neque dolor.</p>
+  <p>Labore eius labore aliquam numquam ut.</p>
+  <p>Non sit labore velit.</p>
+  <p>Dolore ut velit voluptatem consectetur.</p>
+  <p>Dolor neque est sed porro quisquam labore magnam.</p>
+  <p>Aliquam etincidunt etincidunt dolor ut non.</p>
+  <p>Sed quaerat quiquia consectetur neque voluptatem numquam modi.</p>
+  <p>Voluptatem labore porro dolore labore.</p>
+  <p>Consectetur quiquia quisquam quisquam.</p>
+  <p>Est labore ut adipisci.</p>
+  <p>Porro aliquam modi etincidunt sit.</p>
+  <p>Modi numquam etincidunt amet eius non quaerat.</p>
+  <p>Dolorem dolorem ut dolorem tempora porro.</p>
+  <p>Est quiquia porro tempora adipisci.</p>
+  <p>Voluptatem neque dolor consectetur est dolore est.</p>
+  <p>Labore adipisci sed neque sit porro dolor quaerat.</p>
+  <p>Sit sit quiquia quisquam dolor aliquam.</p>
+  <p>Quaerat ut quiquia dolore quisquam quaerat magnam.</p>
+  <p>Modi consectetur voluptatem amet dolorem.</p>
+  <p>Sed amet numquam sed quaerat porro.</p>
+  <p>Dolor consectetur ipsum labore.</p>
+  <p>Dolore tempora dolor adipisci velit dolorem.</p>
+  <p>Voluptatem ipsum non non modi non dolorem neque.</p>
+  <p>Porro ut magnam sit.</p>
+  <p>Ipsum sit ut labore.</p>
+  <p>Porro neque quaerat aliquam eius sed neque aliquam.</p>
+  <p>Numquam ipsum modi dolore.</p>
+  <p>Voluptatem quaerat ipsum non sed.</p>
+  <p>Labore ipsum quisquam sed modi velit aliquam est.</p>
+  <p>Ipsum velit velit numquam quisquam porro neque.</p>
+  <p>Adipisci quisquam labore sed.</p>
+  <p>Modi quaerat dolore neque.</p>
+  <p>Quisquam sit tempora eius consectetur.</p>
+  <p>Velit non eius dolorem.</p>
+  <p>Magnam est quiquia eius.</p>
+  <p>Magnam voluptatem sed sed magnam adipisci modi sed.</p>
+  <p>Porro est magnam sed numquam quaerat.</p>
+  <p>Dolore labore quaerat numquam est ipsum.</p>
+  <p>Numquam magnam voluptatem sit sed voluptatem.</p>
+  <p>Sed amet consectetur dolorem quiquia numquam etincidunt dolor.</p>
+  <p>Numquam quaerat porro numquam quiquia quiquia quaerat.</p>
+  <p>Etincidunt consectetur velit sit ipsum eius quaerat.</p>
+  <p>Magnam dolore dolorem dolor.</p>
+  <p>Eius quisquam etincidunt sed neque quisquam dolorem.</p>
+  <p>Velit sed quisquam quiquia dolor sed.</p>
+  <p>Dolor ipsum ut sit modi ut magnam.</p>
+  <p>Dolor quaerat amet sit.</p>
+  <p>Voluptatem dolorem est quiquia modi ut non aliquam.</p>
+  <p>Neque dolorem sed eius modi non.</p>
+  <p>Quisquam ipsum quiquia est est etincidunt.</p>
+  <p>Porro sit numquam dolor magnam ut eius.</p>
+  <p>Est quiquia quiquia aliquam.</p>
+  <p>Dolore voluptatem adipisci quiquia eius numquam.</p>
+  <p>Consectetur porro magnam ipsum porro modi.</p>
+  <p>Voluptatem quisquam etincidunt dolore tempora adipisci quisquam.</p>
+  <p>Sit non quisquam porro etincidunt.</p>
+  <p>Neque voluptatem dolore consectetur.</p>
+  <p>Consectetur labore sed porro voluptatem consectetur ut.</p>
+  <p>Est est porro sed consectetur dolore adipisci.</p>
+  <p>Est velit dolorem voluptatem sit neque labore.</p>
+  <p>Sed dolorem labore velit labore.</p>
+  <p>Numquam aliquam quaerat etincidunt voluptatem quisquam.</p>
+  <p>Sit ipsum porro etincidunt consectetur.</p>
+  <p>Quiquia consectetur magnam consectetur.</p>
+  <p>Tempora modi amet est neque est magnam.</p>
+  <p>Magnam etincidunt dolor est consectetur amet ipsum neque.</p>
+  <p>Aliquam ut quisquam modi quaerat porro eius.</p>
+  <p>Velit quiquia quiquia sed quiquia quisquam.</p>
+  <p>Velit labore dolor labore magnam quaerat modi.</p>
+  <p>Quiquia est labore non dolorem etincidunt ut est.</p>
+  <p>Dolore non ut quaerat.</p>
+  <p>Etincidunt tempora tempora eius dolorem amet.</p>
+  <p>Modi dolore voluptatem porro dolor quisquam.</p>
+  <p>Quiquia eius numquam aliquam.</p>
+  <p>Voluptatem amet quiquia velit sit sit quaerat sit.</p>
+  <p>Quaerat est quisquam quisquam non magnam eius.</p>
+  <p>Quiquia dolore numquam voluptatem voluptatem quisquam magnam.</p>
+  <p>Voluptatem non non sit non.</p>
+  <p>Dolorem amet tempora voluptatem porro non.</p>
+  <p>Quisquam aliquam ipsum quiquia sit.</p>
+  <p>Dolor eius consectetur consectetur consectetur.</p>
+  <p>Etincidunt quaerat magnam etincidunt adipisci dolorem.</p>
+  <p>Quaerat dolor modi quiquia dolore dolor neque.</p>
+  <p>Velit adipisci non tempora quaerat magnam.</p>
+  <p>Magnam quiquia voluptatem non.</p>
+  <p>Voluptatem non amet ut.</p>
+  <p>Dolore eius non tempora dolorem.</p>
+  <p>Eius porro voluptatem quiquia.</p>
+  <p>Dolor est quiquia magnam non dolor.</p>
+  <p>Neque consectetur consectetur ipsum velit.</p>
+  <p>Voluptatem porro est porro velit.</p>
+  <p>Aliquam ipsum tempora quisquam modi magnam aliquam dolore.</p>
+  <p>Labore ipsum neque non quiquia dolor.</p>
+  <p>Porro quaerat quiquia dolore.</p>
+  <p>Quaerat dolore porro voluptatem numquam dolor.</p>
+  <p>Adipisci porro tempora neque amet quaerat eius.</p>
+  <p>Numquam sit quisquam ut sed labore.</p>
+  <p>Adipisci consectetur magnam ut dolore sit sed voluptatem.</p>
+  <p>Neque eius non porro dolor etincidunt.</p>
+  <p>Aliquam adipisci tempora labore.</p>
+  <p>Dolor quiquia modi voluptatem.</p>
+  <p>Quiquia ut sit dolor labore.</p>
+  <p>Non ut quaerat neque aliquam quisquam.</p>
+  <p>Dolorem dolor modi amet.</p>
+  <p>Etincidunt dolore eius aliquam quiquia dolore quaerat ut.</p>
+  <p>Dolore amet velit non porro numquam consectetur porro.</p>
+  <p>Magnam adipisci dolore modi porro ut.</p>
+  <p>Porro quisquam sit adipisci ut dolore.</p>
+  <p>Ut magnam velit ipsum adipisci magnam velit est.</p>
+  <p>Voluptatem ut modi amet adipisci ipsum dolore.</p>
+  <p>Eius dolore tempora velit voluptatem.</p>
+  <p>Magnam aliquam amet sed quisquam numquam quiquia.</p>
+  <p>Aliquam quisquam etincidunt amet porro dolore adipisci modi.</p>
+  <p>Magnam numquam magnam dolore.</p>
+  <p>Velit ipsum velit amet.</p>
+  <p>Numquam adipisci magnam dolorem numquam quaerat.</p>
+  <p>Dolorem modi non non.</p>
+  <p>Sit magnam modi dolore est dolor quisquam porro.</p>
+  <p>Ipsum modi etincidunt numquam dolorem.</p>
+  <p>Est porro quaerat velit est quisquam magnam.</p>
+  <p>Magnam dolorem ut tempora quisquam neque amet.</p>
+  <p>Sed numquam est numquam.</p>
+  <p>Tempora porro est magnam.</p>
+  <p>Magnam voluptatem dolor ut etincidunt voluptatem etincidunt.</p>
+  <p>Porro adipisci tempora ut velit eius.</p>
+  <p>Magnam quisquam sit labore neque est eius.</p>
+  <p>Adipisci amet dolore non labore.</p>
+  <p>Voluptatem est sit velit sed ut.</p>
+  <p>Tempora magnam magnam quisquam magnam quisquam.</p>
+  <p>Dolor quaerat numquam quisquam.</p>
+  <p>Quaerat quaerat aliquam labore neque.</p>
+  <p>Modi eius tempora tempora sed modi labore.</p>
+  <p>Ipsum magnam porro tempora.</p>
+  <p>Labore amet ut quisquam eius neque.</p>
+  <p>Consectetur numquam amet tempora sed etincidunt magnam velit.</p>
+  <p>Aliquam amet quiquia ipsum.</p>
+</div><div id="codex-pagination-container"></div>
+<script id="codex-pagination-script">
+(() => {
+  const source = document.getElementById('codex-pagination-source');
+  const container = document.getElementById('codex-pagination-container');
+  if (!source || !container) return;
+
+  document.body.classList.add('codex-pagination-enabled');
+
+  const blockTags = new Set([
+    'ADDRESS', 'ARTICLE', 'ASIDE', 'BLOCKQUOTE', 'DETAILS', 'DIV', 'DL', 'FIELDSET',
+    'FIGURE', 'FOOTER', 'FORM', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'HEADER', 'HR',
+    'MAIN', 'NAV', 'OL', 'P', 'PRE', 'SECTION', 'TABLE', 'UL'
+  ]);
+
+  function createPage(pageNumber) {
+    const page = document.createElement('section');
+    page.className = 'codex-page';
+
+    const inner = document.createElement('div');
+    inner.className = 'codex-page-inner';
+
+    const number = document.createElement('div');
+    number.className = 'codex-page-number';
+    number.textContent = `-${pageNumber}-`;
+
+    page.appendChild(inner);
+    page.appendChild(number);
+    container.appendChild(page);
+    return inner;
+  }
+
+  function extractBlocks() {
+    const blocks = [];
+
+    function appendBlock(node, className = '') {
+      const wrapper = document.createElement('div');
+      wrapper.className = `codex-flow-block ${className}`.trim();
+      wrapper.appendChild(node);
+      blocks.push(wrapper);
+    }
+
+    function cloneTextAsParagraph(node) {
+      const text = node.textContent.replace(/\s+/g, ' ').trim();
+      if (!text) return null;
+      const paragraph = document.createElement('p');
+      paragraph.textContent = text;
+      return paragraph;
+    }
+
+    function appendTurnBlocks(turn) {
+      const bubble = turn.querySelector(':scope > .bubble');
+      if (!bubble) {
+        appendBlock(turn.cloneNode(true));
+        return;
+      }
+
+      let isFirst = true;
+      const kind = turn.classList.contains('user') ? 'question' : 'answer';
+
+      Array.from(bubble.childNodes).forEach((child) => {
+        const content = child.nodeType === Node.TEXT_NODE ? cloneTextAsParagraph(child) : child.cloneNode(true);
+        if (!content || (content.nodeType === Node.ELEMENT_NODE && !content.textContent.trim() && !content.children.length)) {
+          return;
+        }
+
+        const block = document.createElement('div');
+        block.className = `codex-flow-block ${kind}${isFirst ? ' codex-flow-start' : ''}`;
+
+        if (isFirst) {
+          const tag = document.createElement('div');
+          tag.className = `codex-speaker-tag ${kind}`;
+          tag.textContent = kind === 'question' ? '질문' : '답변';
+          block.appendChild(tag);
+        }
+
+        block.appendChild(content);
+        blocks.push(block);
+        isFirst = false;
+      });
+    }
+
+    Array.from(source.childNodes).forEach((node) => {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const paragraph = cloneTextAsParagraph(node);
+        if (paragraph) appendBlock(paragraph);
+        return;
+      }
+
+      if (node.nodeType !== Node.ELEMENT_NODE) return;
+
+      if (node.id === 'codex-pagination-container' || node.id === 'codex-pagination-source') {
+        return;
+      }
+
+      if (node.classList.contains('container') && node.querySelector(':scope > .turn')) {
+        Array.from(node.children).forEach((child) => {
+          if (child.classList.contains('turn')) appendTurnBlocks(child);
+          else appendBlock(child.cloneNode(true));
+        });
+        return;
+      }
+
+      if (node.classList.contains('turn')) {
+        appendTurnBlocks(node);
+        return;
+      }
+
+      appendBlock(node.cloneNode(true));
+    });
+
+    return blocks;
+  }
+
+  function splitParagraphBlock(template, currentInner, maxHeight) {
+    const paragraphs = Array.from(template.children).filter((node) => node.tagName === 'P');
+    if (paragraphs.length !== 1) return null;
+
+    const paragraph = paragraphs[0];
+    const text = paragraph.textContent.replace(/\s+/g, ' ').trim();
+    if (text.length < 40) return null;
+
+    const words = text.split(' ').filter(Boolean);
+    const useWordUnits = words.length >= 8;
+    const units = useWordUnits ? words : Array.from(text);
+    if (units.length < 2) return null;
+
+    const joinUnits = (items) => useWordUnits ? items.join(' ') : items.join('');
+
+    let low = 1;
+    let high = units.length - 1;
+    let best = 0;
+
+    while (low <= high) {
+      const mid = Math.floor((low + high) / 2);
+      const testBlock = template.cloneNode(true);
+      testBlock.querySelector('p').textContent = joinUnits(units.slice(0, mid));
+      currentInner.appendChild(testBlock);
+      const fits = currentInner.scrollHeight <= maxHeight;
+      currentInner.removeChild(testBlock);
+
+      if (fits) {
+        best = mid;
+        low = mid + 1;
+      } else {
+        high = mid - 1;
+      }
+    }
+
+    if (!best || best >= units.length) return null;
+
+    const first = template.cloneNode(true);
+    first.querySelector('p').textContent = joinUnits(units.slice(0, best));
+
+    const rest = template.cloneNode(true);
+    const tag = rest.querySelector('.codex-speaker-tag');
+    if (tag) tag.remove();
+    rest.classList.remove('codex-flow-start');
+    rest.querySelector('p').textContent = joinUnits(units.slice(best));
+
+    return { first, rest };
+  }
+
+  function splitListBlock(template, currentInner, maxHeight) {
+    const list = Array.from(template.children).find((node) => node.tagName === 'UL' || node.tagName === 'OL');
+    if (!list || (list.tagName !== 'UL' && list.tagName !== 'OL')) return null;
+
+    const items = Array.from(list.children).filter((node) => node.tagName === 'LI');
+    if (items.length < 2) return null;
+
+    let low = 1;
+    let high = items.length - 1;
+    let best = 0;
+
+    while (low <= high) {
+      const mid = Math.floor((low + high) / 2);
+      const testBlock = template.cloneNode(true);
+      const testList = Array.from(testBlock.children).find((node) => node.tagName === 'UL' || node.tagName === 'OL');
+      Array.from(testList.children).slice(mid).forEach((node) => node.remove());
+      currentInner.appendChild(testBlock);
+      const fits = currentInner.scrollHeight <= maxHeight;
+      currentInner.removeChild(testBlock);
+
+      if (fits) {
+        best = mid;
+        low = mid + 1;
+      } else {
+        high = mid - 1;
+      }
+    }
+
+    if (!best || best >= items.length) return null;
+
+    const first = template.cloneNode(true);
+    const firstList = Array.from(first.children).find((node) => node.tagName === 'UL' || node.tagName === 'OL');
+    Array.from(firstList.children).slice(best).forEach((node) => node.remove());
+
+    const rest = template.cloneNode(true);
+    const tag = rest.querySelector('.codex-speaker-tag');
+    if (tag) tag.remove();
+    rest.classList.remove('codex-flow-start');
+    const restList = Array.from(rest.children).find((node) => node.tagName === 'UL' || node.tagName === 'OL');
+    Array.from(restList.children).slice(0, best).forEach((node) => node.remove());
+
+    return { first, rest };
+  }
+
+  const sourceBlocks = extractBlocks();
+  if (!sourceBlocks.length) return;
+
+  function paginate() {
+    const queue = sourceBlocks.map((block) => block.cloneNode(true));
+    container.innerHTML = '';
+
+    let pageNumber = 1;
+    let currentInner = createPage(pageNumber);
+    let maxHeight = window.innerWidth <= 900 ? Number.POSITIVE_INFINITY : currentInner.clientHeight;
+
+    while (queue.length) {
+      const template = queue.shift();
+      const block = template.cloneNode(true);
+      currentInner.appendChild(block);
+
+      if (currentInner.scrollHeight <= maxHeight) continue;
+
+      currentInner.removeChild(block);
+
+      const split = splitParagraphBlock(template, currentInner, maxHeight) || splitListBlock(template, currentInner, maxHeight);
+      if (split) {
+        currentInner.appendChild(split.first);
+        pageNumber += 1;
+        currentInner = createPage(pageNumber);
+        maxHeight = window.innerWidth <= 900 ? Number.POSITIVE_INFINITY : currentInner.clientHeight;
+        queue.unshift(split.rest);
+        continue;
+      }
+
+      if (currentInner.childElementCount === 0) {
+        currentInner.appendChild(block);
+        pageNumber += 1;
+        currentInner = createPage(pageNumber);
+        maxHeight = window.innerWidth <= 900 ? Number.POSITIVE_INFINITY : currentInner.clientHeight;
+      } else {
+        pageNumber += 1;
+        currentInner = createPage(pageNumber);
+        maxHeight = window.innerWidth <= 900 ? Number.POSITIVE_INFINITY : currentInner.clientHeight;
+        queue.unshift(template);
+      }
+    }
+  }
+
+  function schedulePaginate() {
+    window.requestAnimationFrame(() => window.requestAnimationFrame(paginate));
+  }
+
+  window.addEventListener('load', schedulePaginate);
+  window.addEventListener('resize', schedulePaginate);
+  schedulePaginate();
+})();
+</script>
+</body>
+</html>
